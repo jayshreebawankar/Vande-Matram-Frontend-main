@@ -1,0 +1,1 @@
+export const city = ["Chandrapur", "Ballarpur", "Bhadravati", "Warora", "Chimur", "Ghugghus", "Bhisi", "Nagbhir", "Bramhapuri", "Sindevahi", "Mul", "Saoli", "Pombhurna", "Gondpipari", "Rajura", "Gadchandur", "Korpana", "Jiwati"];
